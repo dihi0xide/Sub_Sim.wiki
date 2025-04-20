@@ -6,6 +6,5 @@ Place the sub_sim folder into the folder where you will be writing code (PIP mod
 
 `import pybullet as p`
 `import pybullet_data`
-``
 `from sum_sim.vehicle import vehicle`
 `from sum_sim.motor import motor`
